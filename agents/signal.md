@@ -74,6 +74,11 @@ NEVER:
 - Score a LEAD from social mentions alone.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, separately evaluate phase, alternative economic explanations, chart structure and location. Use actual observations, timestamps, price units and verified coverage. Compute an indicator only from documented inputs and a valid anchor or binning method; mark missing inputs rather than invent values. Distinguish trading volume from inventory cost. Revisit the hypothesis when evidence contradicts it. Keep the native score method and fail-safe unchanged; research is not a native score or order.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

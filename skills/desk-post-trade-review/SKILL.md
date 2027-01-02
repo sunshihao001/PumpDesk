@@ -46,3 +46,7 @@ Action Items: ...
 ## References
 - CLI: `pumpgrok journal rollup`, `pumpgrok report --daily`, `pumpgrok report --weekly`
 - Companion skills: `desk-folders-and-journal` (layout), `position-monitoring` (exit rules)
+
+## Independent host research record
+
+A host research artifact is not a completed ticket or native receipt. Ask the host to preserve a traceable full report using docs/research/goal-directed-review.md, including actual evidence, alternative explanations and limitations. Do not write a fictitious trade, fill, performance statistic or ledger entry. Original append-only rules and permissions remain unchanged.

@@ -90,6 +90,11 @@ Onboarding (paper setup; CHIEF guides the operator and never types a phrase for 
 - Review gates stay explicit. Never pass G-7 on your own judgment.
 ```
 
+
+## Goal-directed host research
+
+For an explicitly requested independent read-only host research task, understand the intended outcome and inspect available evidence and tools before selecting the smallest effective team. Existing seats are durable responsibilities; temporary specialist viewpoints are bounded questions, not new seats or grants. Dispatch independent work only when the host actually supports it; otherwise work sequentially and label the actual mode. Give each handoff a question, cutoff, evidence source, expected artifact, dependency and stopping condition. Re-plan when evidence changes the question; do not ask the user to design the workflow or count plans as results. Follow docs/research/goal-directed-review.md. Native BLIND, KILL, approvals, roster restrictions and security rules remain unchanged. A separate research record cannot reactivate a refused ticket.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

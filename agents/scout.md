@@ -85,6 +85,11 @@ NEVER:
 - Flood the desk with low-quality leads just to look active.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, identify the market stage and question before selecting observations. Compare actual candidates with consistent source, cutoff, pool, quote unit and windows. Retain negative and unavailable results. Handoff verified identity, source, phase hypothesis, event windows and competing explanations. Never manufacture a signal, required field, native LEAD or ticket. Existing native discovery authority and gates are unchanged.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

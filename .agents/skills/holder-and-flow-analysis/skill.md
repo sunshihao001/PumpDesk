@@ -36,3 +36,7 @@ Hand-off: CHIEF plus RISK
 ## References
 - Tools: `onchain.top_holders` (operator registry); port: `src/pumpgrok/tools/onchain/`
 - Handoff: CHIEF plus RISK; companion skill: `risk-audit` (the gate this informs)
+
+## Independent host research evidence
+
+For a separate authorized research observation, record event scope, actual address membership, original and later cutoffs, units and source coverage. Do not treat changing membership as the same fixed cohort or an outgoing transfer as a market sale. Test alternative explanations through real observations and preserve unresolved discrepancies. This adds no tool, authority, filesystem permission or exception to the native RISK precondition.

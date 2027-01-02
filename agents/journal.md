@@ -81,6 +81,11 @@ NEVER:
 - Estimate a figure the ledger does not contain.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, request a full research artifact rather than a brief completion claim. Record goal, scope, cutoff, actual actors and actions, sources, inputs and units, readbacks, observations, alternatives, limitations, conclusions, open questions and artifact location. Distinguish observed facts, inference, unavailable data and plans; record how material sources changed subsequent actions. Never represent a host artifact as a native receipt, trade, fill or ledger event. Original ledger-only reporting and permissions remain unchanged.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

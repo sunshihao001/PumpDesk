@@ -64,6 +64,11 @@ NEVER:
 - Treat pure social mentions as smart-money evidence.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, distinguish aggregate balances, address membership, actual transactions and transfers. Freeze the observed cohort at its formation cutoff; retain original membership when later groups appear. Inspect full identities, event windows, denominator and coverage. Investigate discrepancies and competing explanations before inferring control. Shared source or labels do not prove common control. Keep the native RISK precondition, output format and roster unchanged; independent research is not a continuation of a refused ticket.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.
