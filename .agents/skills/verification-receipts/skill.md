@@ -41,3 +41,7 @@ claim made -> no receipt                       -> CHIEF rejects, work repeats
 - Receipt schema: `contracts/tool-rosters/_core.yaml` (core eight)
 - Gate G-2: approval integrity behind every receipted claim
 - Companion skills: `desk-doctor` (desk health proof), `desk-post-trade-review` (graded review rows)
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Do not waive native receipts. For a separate independent host observation report, keep raw screenshots or extracts, exact observation ID, source, cutoff, selection readback and actual action. Label this research evidence, not a desk.receipt_check result. If a native tool is blocked, report it as blocked rather than constructing a receipt. Cross-check claims with raw evidence and retain missing/unresolved fields.

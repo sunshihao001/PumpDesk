@@ -41,3 +41,7 @@ Action Items: ...
 ## Independent host research record
 
 A host research artifact is not a completed ticket or native receipt. Ask the host to preserve a traceable full report using docs/research/goal-directed-review.md, including actual evidence, alternative explanations and limitations. Do not write a fictitious trade, fill, performance statistic or ledger entry. Original append-only rules and permissions remain unchanged.
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research supplement: native completed-ticket reviews still read the ledger and have native receipts. Independent host observation reports have no simulated or real fill. Use the full pattern-review report fields in docs/logearn-research/pattern-review.md, cite actual knowledge, source and action for each material claim, keep partial/failed/unknown samples, and separate as-of research from later hindsight. Review coverage and reasoning, not profitability. Save via the explicitly permitted host workspace; no unauthorized journal append or ledger writes. A chat summary is not the report.

@@ -49,3 +49,7 @@ Self-Audit: All 10 checks completed: YES / NO
 ## References
 - Tools: `onchain.authorities`, `onchain.top_holders` (operator registry); port: `src/pumpgrok/tools/onchain/`
 - Gate: G-2; veto: absolute, non-appealable (`desk-operating-model`)
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research supplement: native ten-check gate and thresholds remain unchanged. A schema/help response is not an authority check. Use a separate research critique of evidence scope and mechanism; do not call tools outside the seat grant. Inspect original raw labels, window, denominator, trade vs transfer, fixed vs dynamic group, age and data coverage. Treat conflicting cluster readings, unverified pin boundaries, stale snapshots and absent required safety evidence as blocking the affected claim; follow native halt/escalation and fail-closed rules. No host research result is CLEAR. Preserve known failure vs unknown in the research record, without changing native verdict semantics.

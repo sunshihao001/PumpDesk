@@ -40,3 +40,7 @@ components scored -> weights applied -> signal with reasons -> journal note -> R
 - Fixture: `tests/fixtures/http/holders.json` (recorded holder response shape)
 - Gate G-2: signals feed approval-gated flow as evidence
 - Companion skills: `replay-and-backtest` (weight validation), `desk-strategy-lab` (rule experiments)
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research supplement: do not replace native pinned components, weights, live data requirements or output schema. On host observation records only, test P01/P02/P03 alternatives using WHALE evidence and actual market phase. Validate as-of chart anchors, period, units and supply. Distinguish price acceptance, cost peak, volume POC and event AVWAP. Only compute event VWAP with adequate price-volume data and a verified anchor; report missing if unavailable. Do not score qualitative proxy as native metrics. Assess structure invalidation and freshness using actual evidence, not arbitrary trade thresholds. Keep a separate research-only output to CHIEF/RISK. Natural next pressure not yet observed is UNKNOWN, not a pass.

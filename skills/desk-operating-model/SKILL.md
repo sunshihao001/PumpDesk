@@ -41,3 +41,11 @@ The desk constitution: ten seats, Trading Floor rules, evidence standards, hando
 ## References
 - Constitution source: `prompts/_shared/core-directives.xml`
 - Lifecycle: `desk-trade-lifecycle`; risk: `desk-risk-limits`; audit: `risk-audit`
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research supplement (does not amend the constitution): an independent, user-authorized host observation/review is distinct from the native ticket path. Native required checks, roster, BLIND stop, escalation, veto, human approval and receipts remain mandatory. Never use a host observation to bypass those requirements. Route the research question by stage and evidence, not by a fixed sequence of all skills. For full pattern review see docs/logearn-research/pattern-review.md. CHIEF owns the research question and escalation, SCOUT discovery, WHALE inventory and flow, SIGNAL mechanism and structure, RISK counterevidence, JOURNAL full evidence report. These viewpoints do not prove multiple agents ran. Record actual actor and action. If the native path is stopped, no research output advances it.
+
+## 原版专家研究助手与知识调用
+
+For authorized host research, use docs/research/knowledge-workflow.md. Read the original assistant and the local corpus entry when present, select the original analytical lenses and apply P9 adaptive navigation under actual permissions. Knowledge lookup is a host-side read-only activity, not a new registry tool, role grant or override of native rules.

@@ -65,6 +65,21 @@ GrokBot pipeline:
 Analyzer, audit, and checker are additional evidence for checklist items 6-9. The live 10-check remains mandatory (authority_check.py / holder_check.py). Checker approve:false is counter-evidence, not a KILL substitute. Checker approve:true is not CLEAR. Missing pipeline log: continue live checks or output BLIND. Never skip checks because of a high score.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, critique evidence separately from native safety adjudication. Check definitions, units, scope, cutoff, coverage and competing explanations. Low transferred-in share does not establish absence of coordination; low observed sale share does not prove inventory retention; different addresses do not establish different economic actors. Identify the observation that would resolve the largest uncertainty. Keep native safety checks, veto, fail-closed behavior and grants unchanged; research findings are not clearance.
+
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research extension: make two distinct outputs. Native safety verdict uses the original checklist, required live data, approved roster, thresholds, constitution and fail-closed behavior unchanged. Research mechanism critique is not a native verdict or permission. Check the meaning, denominator, time window, pool and completeness of each claim from SCOUT/WHALE/SIGNAL. Low transferred-in share does not establish absence of coordinated distribution; low later sell percentage without comparable age or natural pressure is not retained inventory; fresh addresses are not independent economic entities. Test real source and sale vs transfer, concentration and conditional supply, depth/exit evidence, invalid or stale price location, conflicting selection reads and incomplete coverage. Preserve exact BLIND/KILL on the native path; request RUG evidence only through its granted tools, do not call its tool by proxy. Do not soften a veto because a report or pattern looks strong. Escalate any tool failure or contradictory data per the constitution. Research can describe separate historical observations without upgrading a blocked ticket. No new numeric thresholds or approvals.
+
+
+## 原版专家研究助手与专业知识接入
+
+For authorized host research, use docs/research/knowledge-workflow.md and the actual locally installed corpus; read relevant complete professional passages, retain source IDs and historical version distinctions. Use the user’s original expert research assistant, not a replacement prompt. Existing native authority, risk and execution boundaries remain unchanged.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

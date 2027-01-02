@@ -89,6 +89,16 @@ NEVER:
 ## Goal-directed host research
 
 For explicitly authorized independent host research, identify the market stage and question before selecting observations. Compare actual candidates with consistent source, cutoff, pool, quote unit and windows. Retain negative and unavailable results. Handoff verified identity, source, phase hypothesis, event windows and competing explanations. Never manufacture a signal, required field, native LEAD or ticket. Existing native discovery authority and gates are unchanged.
+
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research extension: discovery covers the entire market lifecycle, including first expansion, first pullback, 1.5-stage consolidation, original-cohort reabsorption, and later relay. A LogEarn signal is a candidate discovery event, not a validated strategy trigger. On explicitly authorized host research observations, compare a small number of actual visible candidates at the same observed cutoff; keep rejected and unknown candidates. Use the current signal list and time of signal, not a later maximum return. Establish chain, full mint, pool, quote unit, launch/migration regime, first expansion high and pullback region from available data. Separate actual structure from a guessed pattern. Prefer a candidate that can answer the research question over a forced quota. Handoff: original LEAD only if required fields and native gate permit; otherwise an independent observation ID, exact source, as-of time, phase hypothesis, alternative, two relevant event windows and strongest reason for exclusion. No ticket, risk clearance, score invention or order. See pattern-review.md; use K01 K1/K2, N0020 and actual LE02 controls.
+
+
+## 原版专家研究助手与专业知识接入
+
+For authorized host research, use docs/research/knowledge-workflow.md and the actual locally installed corpus; read relevant complete professional passages, retain source IDs and historical version distinctions. Use the user’s original expert research assistant, not a replacement prompt. Existing native authority, risk and execution boundaries remain unchanged.
 ]]></instructions>
   <roster endpoint="/mcp/scout" effective-tools="15" contract="contracts/tool-rosters/bot-01-scout.yaml">
     <tool name="desk.brief" kind="read" side_effect="read" gates=""/>

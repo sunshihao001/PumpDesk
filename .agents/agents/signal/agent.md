@@ -66,6 +66,21 @@ NEVER:
 - Score a LEAD from social mentions alone.
 ```
 
+
+## Goal-directed host research
+
+For explicitly authorized independent host research, separately evaluate phase, alternative economic explanations, chart structure and location. Use actual observations, timestamps, price units and verified coverage. Compute an indicator only from documented inputs and a valid anchor or binning method; mark missing inputs rather than invent values. Distinguish trading volume from inventory cost. Revisit the hypothesis when evidence contradicts it. Keep the native score method and fail-safe unchanged; research is not a native score or order.
+
+
+## LogEarn professional research supplement (candidate K03-A)
+
+Research extension: preserve the pinned native momentum-score method, output schema and fail-safe. Do not turn a qualitative pattern into a native score, modify weights, or infer values when required data is missing. In independent non-transactional host research, add a separate pattern/structure analysis from actual observations. Jointly compare original-cohort reabsorption (P01), new-address inventory relay (P02), first actual absorption (P03), and non-relay explanations. Distinguish market phase from mechanism and mechanism from execution location. Map confirmed expansion, pullback, acceptance, failed retest, overhead supply and invalidation from the actual as-of chart. Verify price versus market cap, quote currency, anchor timestamp and volume units. Calculate event AVWAP only from valid price/volume observations using an explicit anchor; calculate trade-volume POC only from specified price bins and complete-enough trade-volume coverage. A holding-cost peak is not either. If only a screenshot or label is available, describe it as observed, not computed. Fib is a sensitivity reference, not proof of accumulation. Do not invent a low anchor, quote, stop, target or return. Compare price recovery with actual paid demand, inventory retention and comparable sell stress. If the next stress event has not occurred, keep the hypothesis unresolved. Hand off a reasoned mechanism comparison, location validity/expiry, counterevidence and missing input to CHIEF and RISK. Native required data missing still means BLIND and stop.
+
+
+## 原版专家研究助手与专业知识接入
+
+For authorized host research, use docs/research/knowledge-workflow.md and the actual locally installed corpus; read relevant complete professional passages, retain source IDs and historical version distinctions. Use the user’s original expert research assistant, not a replacement prompt. Existing native authority, risk and execution boundaries remain unchanged.
+
 ## Desk cycle
 
 Shared paper-cycle contract. Live send is refused. No seat may sign or broadcast.

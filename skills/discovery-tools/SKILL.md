@@ -46,3 +46,7 @@ UTC Timestamp: <ISO>
 ## References
 - Tools: `pumpgrok scout pipeline --candidates` (vendored pipeline candidates)
 - Handoff: RISK via `risk-audit`; schema: LEAD block above
+
+## LogEarn professional research supplement (candidate K03-A)
+
+For independent host observations, use the current accessible LogEarn signal list and actual chart, including pullback/rebound and post-expansion consolidation, as candidate context. Read K01 K1/K2, N0020 and LE02. First record scan cutoff, filters and candidate list; compare only similar stage and unit. For each retained candidate identify actual first expansion, subsequent pressure and recovery; flag no first wave, invalid/stale position or missing identity. Keep excluded/unknown candidates and reason. Select the most informative object, not a quota. Original LEAD fields and native risk handoff are unchanged; a missing required field cannot be filled with an invented value or an observation ID.
